@@ -65,7 +65,7 @@ if (!sakin) {
 }
 
 const D = $('#oynat'), DV = D.querySelector('video');
-document.addEventListener('click', e => { const b = e.target.closest('[data-tam]'); if (!b) return; const k = b.dataset.tam; DV.src = `v/${k}.mp4`; DV.poster = `g/${k}.webp?v=3`; D.querySelector('b').textContent = ISLER.find(i => i.k === k).ad; D.showModal(); DV.play().catch(() => { }); });
+document.addEventListener('click', e => { const b = e.target.closest('[data-tam]'); if (!b) return; const k = b.dataset.tam; DV.src = `v/${k}${k === 'tanitim' && innerWidth < 900 ? '-kisa' : ''}.mp4`; DV.poster = `g/${k}.webp?v=3`; D.querySelector('b').textContent = b.dataset.ad || ISLER.find(i => i.k === k).ad; D.showModal(); DV.play().catch(() => { }); });
 D.addEventListener('close', () => { DV.pause(); DV.removeAttribute('src'); DV.load(); });
 D.addEventListener('click', e => { if (e.target === D || e.target.closest('button')) D.close(); });
 
