@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sauspro: 13 tasarım, 33 saniyede</title>
+<meta name="description" content="Kesici takım ve makine takımı satan firmalar için hazırladığımız 13 web sitesi tasarımının kısa tanıtımı.">
+<meta name="theme-color" content="#f7f7f6">
+<link rel="canonical" href="https://sauspro.com/tanitim/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="13 tasarım, 33 saniyede">
+<meta property="og:description" content="Kesici takım ve makine takımı satan firmalar için web siteleri.">
+<meta property="og:url" content="https://sauspro.com/tanitim/">
+<meta property="og:image" content="https://sauspro.com/g/tanitim.jpg">
+<link rel="icon" href="../g/simge.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../stil.css?v=3">
+<style>
+.film{padding:clamp(84px,6vw,110px) var(--ic) clamp(48px,5vw,90px)}
+.film h1{font-size:clamp(2rem,4.2vw,4.2rem)}
+.film .alt{margin-top:.7rem;font-size:clamp(1.05rem,1.4vw,1.4rem);font-weight:550}
+.kare{position:relative;margin:clamp(20px,2.4vw,36px) 0;aspect-ratio:16/9;width:min(100%,calc(58vh*16/9));width:min(100%,calc(58svh*16/9));border-radius:12px;overflow:hidden;background:#eceded}
+.kare video{width:100%;height:100%;display:block;object-fit:contain}
+.kare button{position:absolute;inset:0;width:100%;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.kare button[hidden]{display:none}
+.kare button span{display:grid;place-items:center;width:clamp(68px,8vw,112px);aspect-ratio:1;border-radius:50%;background:var(--murekkep);transition:transform .15s}
+.kare button:hover span{transform:scale(1.06)}
+.kare button:focus-visible{outline-offset:-8px}
+.kare svg{width:38%;margin-left:8%;fill:#fff}
+.film .yol{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.6rem}
+.film .yol a:not(.dugme){font-weight:600;text-underline-offset:.3em}
+.film .dugme{text-decoration:none;font-weight:600}
+</style>
+</head>
+<body>
+<header class="ust"><a class="marka" href="/" aria-label="Sauspro, ana sayfa">sauspro</a></header>
+<main class="film">
+  <h1>13 tasarım, 33 saniyede</h1>
+  <p class="alt">Kesici takım ve makine takımı satan firmalar için</p>
+  <div class="kare">
+    <video controls playsinline preload="metadata" poster="../g/tanitim.webp" aria-label="Sauspro tanıtım videosu">
+      <source src="../v/tanitim-kisa.mp4" type="video/mp4" media="(max-width:900px)">
+      <source src="../v/tanitim.mp4" type="video/mp4">
+    </video>
+    <button type="button" aria-label="Videoyu oynat" hidden><span><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg></span></button>
+  </div>
+  <div class="yol"><a class="dugme" href="/">Tasarımlarda firmanızın adını görün</a><a href="mailto:info@sauspro.com">info@sauspro.com</a></div>
+</main>
+<script>
+const v=document.querySelector('video'),d=document.querySelector('.kare button');
+v.controls=false;d.hidden=false;
+d.onclick=()=>{v.play();v.focus()};
+v.onplay=()=>{d.hidden=true;v.controls=true};
+</script>
+</body>
+</html>
