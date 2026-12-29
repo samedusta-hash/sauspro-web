@@ -1,0 +1,95 @@
+@font-face{font-family:Archivo;src:url(font/archivo-latin-standard-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Archivo;src:url(font/archivo-latin-ext-standard-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1E9F}
+:root{--murekkep:#15171a;--sis:#f7f7f6;--ic:clamp(20px,4.4vw,80px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:0}
+body{font:450 clamp(17px,1.2vw,21px)/1.5 Archivo,system-ui,sans-serif;color:var(--murekkep);background:var(--sis);-webkit-tap-highlight-color:transparent;overflow-x:clip}
+h1,h2,h3{font-weight:800;font-stretch:112%;letter-spacing:-.025em;line-height:1.02;text-wrap:balance}
+a{color:inherit}button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:4px}
+.marka{font-weight:900;font-stretch:125%;letter-spacing:-.045em;text-decoration:none;font-size:1.5rem;line-height:1}
+
+.ust{position:absolute;inset:0 0 auto;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:clamp(14px,1.7vw,28px) var(--ic)}
+.ust nav{display:flex;align-items:center;gap:clamp(18px,2.4vw,40px)}
+.ust nav a{text-decoration:none;font-weight:600}
+.ust nav a:not(.dugme):hover{text-decoration:underline;text-underline-offset:.35em}
+.dugme{background:var(--murekkep);color:#fff;padding:.62em 1.15em;border-radius:8px;white-space:nowrap;transition:transform .15s}
+.dugme:active{transform:scale(.97)}
+
+/* açılış: fotoğraftaki etiketlere ziyaretçinin kendi adı yazılır */
+.acilis{position:relative;overflow:hidden}
+.acilis h1{padding:clamp(88px,7vw,132px) var(--ic) 0;font-size:clamp(2.35rem,5.1vw,6rem);max-width:15.5em}
+.dene{position:relative;z-index:2;padding:clamp(18px,1.7vw,30px) var(--ic) 0;display:grid;grid-template-columns:minmax(0,25rem) auto;gap:.55rem 1.5rem;align-items:center;justify-content:start}
+.dene label{grid-column:1/-1;font-weight:550}
+.dene input[type=text]{width:100%;height:3.4rem;padding:0 1.1rem;font-weight:700;font-size:1.15rem;background:#fff;border:2px solid var(--murekkep);border-radius:8px}
+.dene input::placeholder{color:#6b6f75;font-weight:500}
+.dene fieldset{border:0;padding:0;display:flex;gap:.5rem}
+.dene legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.dene fieldset label{display:block;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--r);cursor:pointer;box-shadow:inset 0 0 0 1px #0002}
+.dene fieldset input{position:absolute;opacity:0;pointer-events:none}
+.dene fieldset label:has(:checked){box-shadow:0 0 0 3px var(--sis),0 0 0 6px var(--murekkep)}
+.dene fieldset label:has(:focus-visible){outline:3px solid var(--murekkep);outline-offset:8px;border-radius:50%}
+.tupler{position:relative;aspect-ratio:2;margin-top:-5.4vw}
+.tupler svg{position:absolute;inset:0;width:100%;height:100%;-webkit-mask:linear-gradient(#0000,#000 9%);mask:linear-gradient(#0000,#000 9%)}
+.tupler text{font-family:Archivo;font-weight:750;fill:#15171a}
+.tupler .dik{display:none}
+
+/* her tasarım kendi renginde bir duvar */
+.is{background:var(--z);color:var(--y);padding:clamp(44px,6vw,104px) var(--ic) 0;overflow:hidden}
+.is .bas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,25rem);gap:1rem 3rem;align-items:end;margin-bottom:clamp(22px,2.6vw,46px)}
+.is h2{font-size:clamp(3rem,9.6vw,11.5rem);font-weight:900;font-stretch:var(--en,100%);letter-spacing:-.045em;line-height:.86;margin-left:-.04em}
+.is p{font-size:clamp(1.05rem,1.45vw,1.5rem);line-height:1.35;font-weight:550}
+.ekran{position:relative;display:block;width:100%;padding:0;border:0;background:#0001;aspect-ratio:16/9;max-height:92svh;overflow:hidden;border-radius:14px 14px 0 0;cursor:pointer}
+.ekran video,.ekran img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.izle{display:inline-flex;align-items:center;gap:.6em;margin-top:1rem;padding:.62em 1.1em .62em .95em;border:0;border-radius:8px;background:var(--y,#15171a);color:var(--z,#fff);font-weight:700;cursor:pointer;transition:transform .15s}
+.izle::before{content:"";border:.42em solid #0000;border-left:.68em solid;border-right:0}
+.izle:active{transform:scale(.97)}
+
+.diger{padding:clamp(64px,8vw,136px) var(--ic)}
+.diger h2,.ne h2,.nasil h2{font-size:clamp(2.1rem,4.4vw,5rem)}
+.diger>p{margin-top:.7rem}
+.diger ul{list-style:none;padding:0;margin-top:clamp(28px,3.4vw,56px);display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(28px,3vw,52px) clamp(14px,1.6vw,28px)}
+.diger li{grid-column:span 4}.diger li:nth-child(-n+4){grid-column:span 6}
+.diger .ekran{border-radius:12px;max-height:none}
+.diger b{display:block;font-size:1.3rem;font-weight:800;font-stretch:110%;letter-spacing:-.02em;line-height:1.2}
+.diger li p{color:#4c5157;line-height:1.35;margin-top:.15rem}
+.diger .sat{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-top:.8rem}.diger .izle{margin:0;padding:.42em .85em .42em .75em;font-size:.95rem;flex:none}
+
+.ne{background:#fff;padding:clamp(64px,8vw,136px) var(--ic)}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,96px);margin-top:clamp(28px,3.6vw,60px)}
+.iki h3{font-size:1.15rem;font-stretch:105%;letter-spacing:-.01em;padding-bottom:.9rem;border-bottom:3px solid}
+.iki p{font-size:clamp(1.2rem,1.9vw,2rem);line-height:1.25;font-weight:600;letter-spacing:-.012em;padding:.85em 0;border-bottom:1px solid #15171a26}
+
+.nasil{padding:clamp(64px,8vw,136px) var(--ic)}
+.nasil ol{list-style:none;counter-reset:a;padding:0;margin-top:clamp(28px,3.6vw,60px);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,3vw,56px)}
+.nasil li{counter-increment:a}
+.nasil li::before{content:counter(a);display:block;font-size:clamp(4.5rem,8.5vw,9.5rem);font-weight:900;font-stretch:125%;line-height:.8;letter-spacing:-.05em;margin-bottom:1.6rem}
+.nasil b{font-size:1.45rem;font-weight:800;font-stretch:108%;letter-spacing:-.02em;line-height:1.15}
+.nasil p{margin-top:.45rem;color:#4c5157;max-width:30ch}
+
+.iletisim{background:var(--murekkep);color:#fff;padding:clamp(72px,9vw,160px) var(--ic) clamp(64px,8vw,130px)}
+.iletisim h2{font-size:clamp(2.6rem,7.4vw,8.6rem);overflow-wrap:anywhere;line-height:.95}
+.iletisim>p{font-size:clamp(1.1rem,1.5vw,1.55rem);max-width:36ch;margin-top:1.6rem;line-height:1.4;color:#d5d8dc}
+.yollar{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;margin-top:clamp(28px,3.4vw,54px)}
+.yollar a{font-weight:750;font-size:clamp(1.25rem,2.3vw,2.4rem);letter-spacing:-.02em;text-underline-offset:.22em;text-decoration-thickness:.07em}
+.yollar .eposta{background:#fff;color:var(--murekkep);text-decoration:none;padding:.62em .9em;border-radius:12px;transition:transform .15s}.yollar .eposta:active{transform:scale(.98)}
+footer{background:var(--murekkep);color:#a9aeb4;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem 2rem;padding:1.6rem var(--ic);border-top:1px solid #ffffff24;font-size:.92rem}
+footer .marka{color:#fff}
+
+dialog{border:0;padding:0;margin:auto;width:min(94vw,160svh);max-width:none;max-height:none;background:#0b0c0e;color:#fff;border-radius:14px;overflow:hidden}
+dialog::backdrop{background:#0b0c0ee0}
+dialog video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+dialog div{display:flex;justify-content:space-between;align-items:center;padding:.6rem .7rem .6rem 1.1rem}
+dialog button{background:#fff;color:#15171a;border:0;border-radius:8px;font-weight:700;padding:.6em 1.1em;cursor:pointer}
+
+@media(max-width:820px){
+  .ust nav a:not(.dugme){display:none}
+  .is .bas,.iki,.nasil ol{grid-template-columns:1fr}
+  .is .ekran{width:calc(100% + var(--ic)*2);margin-inline:calc(var(--ic)*-1);border-radius:0}
+  .diger li,.diger li:nth-child(-n+4){grid-column:1/-1}
+  .nasil li{display:grid;grid-template-columns:4.6rem 1fr}.nasil li::before{grid-row:1/3;font-size:4rem;margin:0}.nasil p{max-width:none}
+  .dene{grid-template-columns:1fr}
+  .tupler{aspect-ratio:1100/1232;margin-top:-6vw}
+  .tupler .yan{display:none}.tupler .dik{display:block}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}

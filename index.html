@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sauspro: Kesici takım firmalarına web sitesi</title>
+<meta name="description" content="Kesici takım satan firmalara özel web sitesi yapıyoruz. Ürünleriniz 3D görünür, müşteriniz ölçüsünü seçer, teklif isteği WhatsApp'ınıza düşer.">
+<meta name="theme-color" content="#f7f7f6">
+<link rel="canonical" href="https://sauspro.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Kesici takım firmalarına web sitesi">
+<meta property="og:description" content="Ürünleriniz 3D görünür, müşteriniz ölçüsünü seçer, teklif isteği WhatsApp'ınıza düşer.">
+<meta property="og:url" content="https://sauspro.com/">
+<meta property="og:image" content="https://sauspro.com/g/paylas.jpg">
+<link rel="icon" href="g/simge.svg" type="image/svg+xml">
+<link rel="preload" href="font/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="ust">
+  <a class="marka" href="#bas" aria-label="Sauspro, sayfanın başı">sauspro</a>
+  <nav aria-label="Ana menü"><a href="#isler">Tasarımlar</a><a href="#nasil">Nasıl çalışıyoruz</a><a class="dugme" href="#iletisim">Bize yazın</a></nav>
+</header>
+
+<main id="bas">
+<section class="acilis">
+  <h1>Kesici takım firmalarına web sitesi yapıyoruz.</h1>
+  <form class="dene" autocomplete="off">
+    <label for="ad">Firmanızın adını yazın, etiketlerde görün</label>
+    <input id="ad" type="text" maxlength="22" placeholder="Firmanızın adı" enterkeyhint="done" spellcheck="false">
+    <fieldset><legend>Kapak rengi</legend></fieldset>
+  </form>
+  <div class="tupler" id="tupler"></div>
+</section>
+
+<section class="isler" id="isler" aria-label="Tasarımlarımız"></section>
+
+<section class="diger">
+  <h2>Yedi tasarım daha</h2>
+  <p>Hepsi hazır. Birine dokunun, videosu açılsın.</p>
+  <ul id="diger"></ul>
+</section>
+
+<section class="ne">
+  <h2>Tasarım değişir, bunlar değişmez</h2>
+  <div class="iki">
+    <div><h3>Müşteriniz</h3>
+      <p>Takımı türünden bulur, çapını seçer.</p>
+      <p>Ekranda çevirir, yakından bakar.</p>
+      <p>Seçtiklerini WhatsApp’tan size yollar.</p>
+      <p>Aynısını telefondan da yapar.</p>
+    </div>
+    <div><h3>Siz</h3>
+      <p>Yeni ürünü kendiniz eklersiniz.</p>
+      <p>Adınızı, logonuzu, renginizi görürsünüz.</p>
+      <p>Teklif isteğini hazır liste olarak alırsınız.</p>
+      <p>Fiyatı müşterinize siz verirsiniz.</p>
+    </div>
+  </div>
+</section>
+
+<section class="nasil" id="nasil">
+  <h2>Üç adımda yayındasınız</h2>
+  <ol>
+    <li><b>Tasarımı seçin</b><p>Videolara bakın, beğendiğinizi söyleyin. Kararsız kalırsanız birlikte bakarız.</p></li>
+    <li><b>Ürünlerinizi verin</b><p>Logonuz, iletişim bilgileriniz ve ürün listeniz yeter. Siteye biz yerleştiririz.</p></li>
+    <li><b>Deneyip onaylayın</b><p>Siteyi önce siz gezersiniz. İçinize sinince kendi adresinizde açarız.</p></li>
+  </ol>
+</section>
+
+<section class="iletisim" id="iletisim">
+  <h2><span id="hitap">Firmanız</span> için konuşalım</h2>
+  <p>Bursa’dayız. Bursa’daysanız yerinize gelir, gösteririz. Başka şehirdeyseniz görüntülü görüşürüz.</p>
+  <div class="yollar"><a class="eposta" id="eposta" href="mailto:info@sauspro.com">info@sauspro.com</a><a class="wa" id="wa" hidden target="_blank" rel="noopener">WhatsApp’tan yazın</a><a class="tel" id="tel" hidden></a></div>
+</section>
+</main>
+
+<footer><span class="marka">sauspro</span><p>Tasarımlardaki ürünler, kodlar ve iletişim bilgileri örnektir.</p></footer>
+
+<dialog id="oynat" aria-label="Tasarım videosu"><video controls playsinline preload="none"></video><div><b></b><button type="button">Kapat</button></div></dialog>
+
+<script src="etiket.js"></script>
+<script type="module" src="uygulama.js"></script>
+<noscript><style>.dene{display:none}</style></noscript>
+</body>
+</html>
