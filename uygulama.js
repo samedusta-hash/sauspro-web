@@ -1,39 +1,40 @@
 // Telefon belli olunca yalnız burası doldurulur: '905xxxxxxxxx'. Boşken WhatsApp ve telefon hiç görünmez.
 const TELEFON = '', EPOSTA = 'info@sauspro.com';
 
+// z: kutunun rengi, y: yazının rengi
 const ISLER = [
-  { k: 'robot', ad: 'Robot Kol', z: '#f26a2b', y: '#15171a', en: '100%', s: 'Müşteri takımı seçer, robot raftan alıp ekrana uzatır. Sepete eklenince kasaya bırakır.' },
-  { k: 'seffaf', ad: 'Şeffaf', z: '#e9ebea', y: '#15171a', en: '118%', s: 'Her takım kendi tüpünde, etiketinde firmanın adı. Tüpe dokununca takım çıkar.' },
-  { k: 'dolap', ad: 'Takım Dolabı', z: '#f7ae05', y: '#17130a', en: '82%', s: 'Site bir takım dolabı. Çekmece açılır, takım yerinden alınır, çapı değişince büyür.' },
-  { k: 'tezgah', ad: 'Tezgâh', z: '#1f2225', y: '#fff', en: '125%', s: 'Site CNC tezgâhının içi. Seçilen takım metali ekranda keser, deliğini açar.' },
-  { k: 'pleyt', ad: 'Pleyt', z: '#cbc7bf', y: '#15171a', en: '125%', s: 'Bütün takımlar tek granit taşın üstünde. Çap seçilir, uyanlar yan yana dizilir.' },
-  { k: 'dukkan', ad: 'Dükkân', z: '#02566a', y: '#fff', en: '112%', s: 'Alışılmış bir takım mağazası. Türü seç, ölçüyü seç, sepete ekle, teklif iste.' },
+  { k: 'robot', ad: 'Robot Kol', z: '#f26a2b', y: '#15171a', s: 'Müşteri takımı seçer, robot raftan alıp uzatır.' },
+  { k: 'dolap', ad: 'Takım Dolabı', z: '#f7ae05', y: '#17130a', s: 'Çekmece açılır, takım yerinden alınır.' },
+  { k: 'seffaf', ad: 'Şeffaf', z: '#dfe5ea', y: '#15171a', s: 'Her takım kendi tüpünde, etiketinde firmanın adı.' },
+  { k: 'tezgah', ad: 'Tezgâh', z: '#1f2225', y: '#fff', s: 'Seçilen takım metali ekranda keser.' },
+  { k: 'pleyt', ad: 'Pleyt', z: '#cbc7bf', y: '#15171a', s: 'Bütün takımlar tek granit taşın üstünde.' },
+  { k: 'dukkan', ad: 'Dükkân', z: '#02566a', y: '#fff', s: 'Türü seç, ölçüyü seç, sepete ekle.' },
+  { k: 'talas', ad: 'Talaş', z: '#54457f', y: '#fff', s: 'Sayfa kaydıkça takımlar çeliği keser.' },
+  { k: 'teknik', ad: 'Teknik Resim', z: '#1b3fae', y: '#fff', s: 'Dokunulan çizim gerçek takıma döner.' },
+  { k: 'biten', ad: 'Biten Parça', z: '#b5dbc7', y: '#15171a', s: 'Parçaya dokunulur, orayı açan takım gelir.' },
+  { k: 'katalog', ad: 'Canlı Katalog', z: '#077a4f', y: '#fff', s: 'Katalog açılır, takım sayfadan kalkar.' },
+  { k: 'kumpas', ad: 'Kumpas', z: '#a61f2b', y: '#fff', s: 'Kumpas çekilir, o çaptaki takımlar gelir.' },
+  { k: 'uyar', ad: 'Uyar', z: '#a9cdf2', y: '#15171a', s: 'Tezgâh seçilir, yalnız uyan takım gelir.' },
+  { k: 'yaz', ad: 'Yaz Gelsin', z: '#cdea52', y: '#15171a', s: 'Müşteri işini yazar, site takımı bulur.' },
 ];
-const DIGER = [
-  { k: 'talas', ad: 'Talaş', s: 'Sayfa kaydıkça takımlar çelik levhayı keser.' },
-  { k: 'teknik', ad: 'Teknik Resim', s: 'Dokunulan çizim gerçek takıma döner.' },
-  { k: 'biten', ad: 'Biten Parça', s: 'Parçanın bir yerine dokunulur, orayı açan takım gelir.' },
-  { k: 'katalog', ad: 'Canlı Katalog', s: 'Basılı katalog açılır, takım sayfadan kalkar.' },
-  { k: 'kumpas', ad: 'Kumpas', s: 'Kumpas çekilir, o çaptaki takımlar sıralanır.' },
-  { k: 'uyar', ad: 'Uyar', s: 'Tezgâh seçilir, yalnız ona uyan takım gelir.' },
-  { k: 'yaz', ad: 'Yaz Gelsin', s: 'Müşteri işini yazar, site takımı bulur.' },
-];
-const KAPAK = [['', 'Karışık renk', 'conic-gradient(#ff7a1a 0 20%,#2f7bff 0 40%,#f6b400 0 60%,#d4145a 0 80%,#0c9b6a 0)'], ['#1e63d6', 'Mavi'], ['#d0202e', 'Kırmızı'], ['#0a7d4f', 'Yeşil'], ['#f08c00', 'Turuncu']];
+const KAPAK = [['', 'Karışık renk', 'conic-gradient(#ff7a1a 0 20%,#2f7bff 0 40%,#f6b400 0 60%,#d4145a 0 80%,#0c9b6a 0)'], ['#d0202e', 'Kırmızı'], ['#8a1230', 'Bordo'], ['#e0338a', 'Pembe'], ['#7a3fc4', 'Mor'], ['#1d2f7d', 'Lacivert'], ['#1e63d6', 'Mavi'], ['#19a7cf', 'Turkuaz'], ['#0a7d4f', 'Yeşil'], ['#7fb81e', 'Açık yeşil'], ['#f5c400', 'Sarı'], ['#f08c00', 'Turuncu'], ['#4b535c', 'Antrasit']];
 
 const $ = s => document.querySelector(s), kac = s => s.replace(/[&<>"]/g, c => `&#${c.charCodeAt()};`), sakin = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const buyuk = s => s.toLocaleUpperCase('tr-TR');
 
 // ---- tasarımlar
-const ekran = i => `<div class="ekran" data-tam="${i.k}"><img src="g/${i.k}.webp" alt="${i.ad} tasarımından bir ekran" loading="lazy" width="1280" height="720"><video muted loop playsinline preload="none" aria-hidden="true" data-src="v/${i.k}-kisa.mp4"></video></div>`, izle = (i, y) => `<button type="button" class="izle" data-tam="${i.k}" aria-label="${i.ad} videosunu izle">${y}</button>`;
-$('#isler').innerHTML = ISLER.map(i => `<article class="is" style="--z:${i.z};--y:${i.y};--en:${i.en}"><div class="bas"><h2>${i.ad}</h2><div><p>${i.s}</p>${izle(i, 'Videoyu izle')}</div></div>${ekran(i)}</article>`).join('');
-$('#diger').innerHTML = DIGER.map(i => `<li>${ekran(i)}<div class="sat"><div><b>${i.ad}</b><p>${i.s}</p></div>${izle(i, 'İzle')}</div></li>`).join('');
+$('#kutular').innerHTML = ISLER.map(i => `<li style="--z:${i.z};--y:${i.y}" data-tam="${i.k}"><div class="ekran"><img src="g/${i.k}.webp" alt="${i.ad} tasarımından bir ekran" loading="lazy" width="1280" height="720"><video muted loop playsinline preload="none" aria-hidden="true" data-src="v/${i.k}-kisa.mp4"></video></div><div class="sat"><div><h3>${i.ad}</h3><p>${i.s}</p></div><button type="button" class="izle" aria-label="${i.ad} videosunu izle">İzle</button></div></li>`).join('');
 
-// yalnız görünen klip oynar
-const bak = new IntersectionObserver(L => L.forEach(({ target: v, isIntersecting: g }) => { if (!g) return v.pause(); if (!v.src) v.src = v.dataset.src; v.play().catch(() => { }); }), { threshold: .25 });
-if (!sakin) document.querySelectorAll('.ekran video').forEach(v => { v.style.opacity = 0; v.addEventListener('playing', () => v.style.opacity = 1, { once: true }); bak.observe(v); });
+// bilgisayarda üstüne gelinen, telefonda ekranın ortasındaki kutu oynar; hepsi birden oynamaz
+const oyna = (li, ac) => { const v = li.querySelector('video'); if (!ac) { v.pause(); v.classList.remove('ac'); return; } if (!v.src) { v.src = v.dataset.src; v.addEventListener('playing', () => v.classList.add('ac')); } v.play().catch(() => { }); };
+if (!sakin) {
+  const L = document.querySelectorAll('#kutular li');
+  if (matchMedia('(hover:hover)').matches) L.forEach(li => { li.addEventListener('pointerenter', () => oyna(li, true)); li.addEventListener('pointerleave', () => oyna(li, false)); });
+  else { const bak = new IntersectionObserver(G => G.forEach(g => oyna(g.target, g.isIntersecting)), { rootMargin: '-49% 0px -49% 0px' }); L.forEach(li => bak.observe(li)); }
+}
 
 const D = $('#oynat'), DV = D.querySelector('video');
-document.addEventListener('click', e => { const b = e.target.closest('[data-tam]'); if (!b) return; const k = b.dataset.tam; DV.src = `v/${k}.mp4`; DV.poster = `g/${k}.webp`; D.querySelector('b').textContent = [...ISLER, ...DIGER].find(i => i.k === k).ad; D.showModal(); DV.play().catch(() => { }); });
+document.addEventListener('click', e => { const b = e.target.closest('[data-tam]'); if (!b) return; const k = b.dataset.tam; DV.src = `v/${k}.mp4`; DV.poster = `g/${k}.webp`; D.querySelector('b').textContent = ISLER.find(i => i.k === k).ad; D.showModal(); DV.play().catch(() => { }); });
 D.addEventListener('close', () => { DV.pause(); DV.removeAttribute('src'); DV.load(); });
 D.addEventListener('click', e => { if (e.target === D || e.target.closest('button')) D.close(); });
 
