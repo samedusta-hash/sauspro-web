@@ -32,7 +32,8 @@ a{color:inherit}button,input{font:inherit;color:inherit}
 .dene fieldset label:has(:focus-visible){outline:3px solid var(--murekkep);outline-offset:8px;border-radius:50%}
 .tupler{position:relative;aspect-ratio:2;margin-top:-2.6vw}
 .tupler svg{position:absolute;inset:0;width:100%;height:100%;-webkit-mask:linear-gradient(#0000,#000 9%);mask:linear-gradient(#0000,#000 9%)}
-.tupler text{font-family:Archivo;font-weight:750;fill:#15171a}
+.ad text{font-family:Archivo}
+.tupler text,.ad [data-e] text{font-family:Archivo;font-weight:750;fill:#15171a}
 .tupler .dik{display:none}
 
 /* her tasarım kendi renginde bir kutu */
@@ -43,7 +44,7 @@ a{color:inherit}button,input{font:inherit;color:inherit}
 .isler li:nth-child(-n+4){grid-column:span 3}
 .isler li:hover{transform:translateY(-4px)}
 .ekran{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:9px}
-.ekran img,.ekran video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ekran img,.ekran video,.ekran svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ekran video{opacity:0;transition:opacity .25s}.ekran video.ac{opacity:1}
 .sat{flex:1;display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;padding:clamp(14px,1.2vw,22px) .3rem .4rem}
 .isler h3{font-size:clamp(1.35rem,1.75vw,2rem);line-height:1.1}
